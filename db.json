@@ -15,4 +15,12 @@
       "pwd": "123",
       "email": "john@gmail.com"
     }
-  ]}
+
+  ],
+"medicines":[
+  {
+    "id":"1",
+    "name":"paracitamol"
+  }
+]
+}
